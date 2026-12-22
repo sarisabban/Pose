@@ -56,6 +56,11 @@ conda activate env
 pip3 install git+https://github.com/sarisabban/Pose
 ```
 
+Import all parameters:
+```bash
+python3 -c "from pose import *; tools.Port('ff19SB'); tools.Port('charmm36'); tools.Port('autodock vina'); tools.Port('ref15', accept_rosetta_license=True)"
+```
+
 ---
 
 ## Quick Start
